@@ -173,7 +173,7 @@ This section presents screenshots of the developed application and its database 
 
 The main interface contains asset information input fields, category and status selection controls, CRUD buttons, a search field, and a DataGridView for displaying asset records.
 
-![IT Asset Management System Main Interface](screenshots/main-form.jpeg)
+![IT Asset Management System - Main Interface](screenshots/main-form.png)
 
 ### 5.2 Add Asset Interface
 
